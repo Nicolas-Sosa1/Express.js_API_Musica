@@ -1,6 +1,6 @@
 import express from 'express'
-import rotuteCancion from './routes/rotuteCancion.routes.js'
-import rotutePlayList from './routes/rotutePlayList.routes.js'
+import rotuteCancion from './routes/Cancion.routes.js'
+import rotutePlayList from './routes/PlayList.routes.js'
 
 //PUERTO
 
